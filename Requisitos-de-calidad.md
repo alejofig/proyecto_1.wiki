@@ -16,4 +16,4 @@
 1. **Escalabilidad:** En caso de eventos masivos, es necesario monitorear a los deportistas y notificar con alertas y cambios a los participantes al mismo tiempo, y hasta con 1000 usuarios simultáneos.
 1. **Latencia:** Se debe poder agendar una sesión con un entrenador o médico en menos de 2 segundos.
 1. **Disponibilidad:** El servicio de entrenador debe estar disponible durante todo el tiempo del entrenamiento.
-1. # **Disponibilidad:** El servicio de comunicación con el entrenador o médico debe poderse prestar en momentos de alta demanda, ya sea antes o después de los eventos masivos. El sistema debe soportar estos picos.
+1. **Disponibilidad:** El servicio de comunicación con el entrenador o médico debe poderse prestar en momentos de alta demanda, ya sea antes o después de los eventos masivos. El sistema debe soportar estos picos.
