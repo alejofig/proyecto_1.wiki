@@ -3,7 +3,7 @@
 ## Documento del alcance
 * [EDT en formato árbol]()
 * [EDT en formato tabular]()
-## Hoja de trabajo
+## Hoja de trabajo
 * [Objetivos]()
 * [Restricciones de negocio]()
 * [Restricciones de tecnología]()
