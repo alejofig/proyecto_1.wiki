@@ -1,5 +1,5 @@
 # Contenido
-* [Home](wiki)
+* [Home](wiki/wiki)
 ## Documento del alcance
 * [EDT en formato árbol]()
 * [EDT en formato tabular]()
