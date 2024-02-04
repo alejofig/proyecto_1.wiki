@@ -1,8 +1,8 @@
 # Contenido
 * [Home](https://github.com/alejofig/proyecto_1/wiki)
 ## [Documento del alcance](1.-Documento-del-alcance)
-* [EDT en formato árbol]()
-* [EDT en formato tabular]()
+* [EDT en formato árbol](EDT-en-formato-árbol)
+* [EDT en formato tabular](EDT-en-formato-tabular)
 ## [Hoja de trabajo](2.-Hoja-de-trabajo)
 * [Objetivos](Objetivos-de-negocio)
 * [Restricciones de negocio](Restricciones-de-negocio)
