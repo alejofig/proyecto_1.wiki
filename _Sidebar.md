@@ -10,6 +10,7 @@
 * [Requisitos de calidad](Requisitos-de-calidad)
 * [Backlog de arquitectura](Backlog-de-arquitectura)
 ## [Documento de estrategia de pruebas](3.-Documento-de-estrategia-de-pruebas)
+* [Documento Estrategia de Pruebas]
 ## [Visión de arquitectura](4.-Visión-de-arquitectura)
 * [Problema de negocio a resolver](Problema-de-negocio-a-resolver)
 * [Objetivos de los stakeholders](Objetivos-de-los-stakeholders)
