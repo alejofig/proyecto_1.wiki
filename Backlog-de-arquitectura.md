@@ -1,0 +1,1 @@
+Se puede consultar el Backlog de arquitectura en Jira mediante el siguiente enlace: [Backlog-Arquitectura-PF](https://final-project-miso.atlassian.net/jira/software/c/projects/BAP/boards/3/backlog)
