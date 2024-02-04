@@ -1,6 +1,6 @@
 # Contenido
 * [Home](https://github.com/alejofig/proyecto_1/wiki)
-## Documento del alcance
+## [Documento del alcance](1.-Documento-del-alcance)
 * [EDT en formato árbol]()
 * [EDT en formato tabular]()
 ## [Hoja de trabajo](2.-Hoja-de-trabajo)
@@ -9,8 +9,8 @@
 * [Restricciones de tecnología](Restricciones-de-tecnología)
 * [Requisitos de calidad](Requisitos-de-calidad)
 * [Backlog de arquitectura](Backlog-de-arquitectura)
-## Documento de estrategia de pruebas
-## Visión de arquitectura
+## [Documento de estrategia de pruebas](3.-Documento-de-estrategia-de-pruebas)
+## [Visión de arquitectura](4.-Visión-de-arquitectura)
 * [Problema de negocio a resolver]()
 * [Objetivos de los stakeholders]()
 * [Riesgos]()
