@@ -76,104 +76,104 @@
 
 4. Aplicación Móvil 
 
-4.1. Funcionalidades Básicas 
+> 4.1. Funcionalidades Básicas 
 
-4.1.1. Acompañamiento en Tiempo Real 
+> > 4.1.1. Acompañamiento en Tiempo Real 
 
-4.1.2. Recordatorios de Ingesta y Comida 
+> > 4.1.2. Recordatorios de Ingesta y Comida 
 
-4.1.3. Alertas sobre Eventos y Seguridad 
+> > 4.1.3. Alertas sobre Eventos y Seguridad 
 
-4.1.4. Verificación de Parámetros de Salud 
+> > 4.1.4. Verificación de Parámetros de Salud 
 
-4.1.5. Motivación para Culminar Retos 
+> > 4.1.5. Motivación para Culminar Retos 
 
-4.2. Plan Gratuito 
+> 4.2. Plan Gratuito 
 
-4.2.1. Recomendación de Eventos y Lugares 
+> > 4.2.1. Recomendación de Eventos y Lugares 
 
-4.2.2. Integración con Aplicaciones Complementarias 
+> > 4.2.2. Integración con Aplicaciones Complementarias 
 
-4.2.3. Tablero de Control y Resultados de Eventos 
+> > 4.2.3. Tablero de Control y Resultados de Eventos 
 
-4.3. Plan Intermedio 
+> 4.3. Plan Intermedio 
 
-4.3.1. Seguimiento en Tiempo Real 
+> > 4.3.1. Seguimiento en Tiempo Real 
 
-4.3.2. Monitoreo de Parámetros durante la Sesión 
+> > 4.3.2. Monitoreo de Parámetros durante la Sesión 
 
-4.3.3. Recálculo de Objetivos en Tiempo Real 
+> > 4.3.3. Recálculo de Objetivos en Tiempo Real 
 
-4.4. Plan Premium 
+> 4.4. Plan Premium 
 
-4.4.1. Servicio de Entrenador/Deportólogo Personalizado 
+> > 4.4.1. Servicio de Entrenador/Deportólogo Personalizado 
 
-4.4.2. Cuidado Post-Ejercicio y Recuperación 
+> > 4.4.2. Cuidado Post-Ejercicio y Recuperación 
 
-4.4.3. Agenda con Centros Avalados por SportApp 
+> > 4.4.3. Agenda con Centros Avalados por SportApp 
 
   
 
 5. Implementación de Funcionalidades 
 
-5.1. Fase de Inicio 
+> 5.1. Fase de Inicio 
 
-5.1.1. Definición del Alcance 
+> > 5.1.1. Definición del Alcance 
 
-5.1.2. Detalle de Historias de Usuario 
+> > 5.1.2. Detalle de Historias de Usuario 
 
-5.1.3. Preparación de Herramientas y Ambiente de Trabajo 
+> > 5.1.3. Preparación de Herramientas y Ambiente de Trabajo 
 
-5.2. Sprints 
+> 5.2. Sprints 
 
-5.2.1. Planeación del Sprint 
+> > 5.2.1. Planeación del Sprint 
 
-5.2.2. Desarrollo del Sprint 
+> > 5.2.2. Desarrollo del Sprint 
 
-5.2.3. Implementación de Historias de Usuario 
+> > 5.2.3. Implementación de Historias de Usuario 
 
-5.2.4. Refinamiento de Historias de Usuario 
+> > 5.2.4. Refinamiento de Historias de Usuario 
 
-5.2.5. Revisión 
+> > 5.2.5. Revisión 
 
-5.2.6. Retrospectiva 
+> > 5.2.6. Retrospectiva 
 
  
 
 6. Coordinación  
 
-6.1. Reuniones de Avance 
+> 6.1. Reuniones de Avance 
 
-6.2. Resolución de Problemas 
+> 6.2. Resolución de Problemas 
 
-6.3. Alineación con Objetivos y Metas 
+> 6.3. Alineación con Objetivos y Metas 
 
   
 
 7. Pruebas y Calidad 
 
-7.1. Planificación de Pruebas 
+> 7.1. Planificación de Pruebas 
 
-7.2. Ejecución de Pruebas 
+> 7.2. Ejecución de Pruebas 
 
-7.3. Evaluación de Atributos de Calidad 
+> 7.3. Evaluación de Atributos de Calidad 
 
   
 
 8. Documentación 
 
-8.1. Documentación Técnica 
+> 8.1. Documentación Técnica 
 
-8.2. Manuales de Usuario 
+> 8.2. Manuales de Usuario 
 
-8.3. Informes de Avance y Resultados 
+> 8.3. Informes de Avance y Resultados 
 
  
 
 9. Entrega del Prototipo 
 
-9.1. Despliegue en la Nube y Persistencia de Datos 
+> 9.1. Despliegue en la Nube y Persistencia de Datos 
 
-9.2. Demostración del Prototipo 
+> 9.2. Demostración del Prototipo 
 
-9.3. Explicación de Atributos de Calidad Implementados 
+> 9.3. Explicación de Atributos de Calidad Implementados 
