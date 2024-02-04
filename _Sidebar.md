@@ -1,5 +1,5 @@
 # Contenido
-* [Home](wiki/wiki)
+* [Home](https://github.com/alejofig/proyecto_1/wiki)
 ## Documento del alcance
 * [EDT en formato árbol]()
 * [EDT en formato tabular]()
