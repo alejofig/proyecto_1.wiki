@@ -1,0 +1,3 @@
+* SportApp desea incursionar en el segmento de las aplicaciones de apoyo y gestión a deportistas no profesionales, siendo utilizada por más de 100 usuarios en el próximo año.
+* SportApp busca posicionarse como un jugador principal en el segmento de las aplicaciones de salud y bienestar, logrando acumular más de 500 descargas desde las principales tiendas de aplicaciones en el primer año.
+* SportApp se centra en el mercado hispano parlante ofreciendo servicios a usuarios latinoamericanos, por lo que busca posicionarse como la aplicación deportiva #1 en un total de 3 países dentro de los 9 meses posteriores a su lanzamiento.
