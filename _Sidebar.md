@@ -4,11 +4,11 @@
 * [EDT en formato árbol]()
 * [EDT en formato tabular]()
 ## Hoja de trabajo
-* [Objetivos]()
-* [Restricciones de negocio]()
-* [Restricciones de tecnología]()
+* [Objetivos](Objetivos-de-negocio)
+* [Restricciones de negocio](Restricciones-de-negocio)
+* [Restricciones de tecnología](Restricciones-de-tecnología)
 * [Requisitos de calidad]()
-* [Backlog de arquitectura]()
+* [Backlog de arquitectura](Backlog-de-arquitectura)
 ## Documento de estrategia de pruebas
 ## Visión de arquitectura
 * [Problema de negocio a resolver]()
