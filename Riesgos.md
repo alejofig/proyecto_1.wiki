@@ -1,1 +1,1 @@
-.
+<img width="1139" alt="image" src="https://github.com/alejofig/proyecto_1/assets/32213352/61622a92-9cbd-44ec-a140-2f2c45245e05">
