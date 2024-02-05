@@ -12,7 +12,7 @@ _Cuando un usuario está entrenando, se realiza la verificación de los parámet
 _Cuando se quiera abandonar los planes de entrenamiento y se detecte un cambio o comportamiento que indique que el usuario está terminando antes de tiempo, se debe enviar un mensaje para motivarlo a que continue entrenando. Esto debe suceder en máximo 2 segundos._
 * **Latencia:** El proceso de registro, clasificación y recomendación de planes de un usuario se debe realizar en menos de 3 segundos.
 
-_Cuando se quiera agregar un usuario nuevo, la aplicación debe realizar el registro, la clasificación y la recomandación de planes para el usuario. Esto debe suceder en máximo 3 segundos._
+_Cuando se quiera agregar un usuario nuevo, la aplicación debe realizar el registro, la clasificación y la recomendación de planes para el usuario. Esto debe suceder en máximo 3 segundos._
 * **Disponibilidad:** El registro de usuarios nuevos debe funcionar en todo momento (7x24x265).
 
 _Cuando se quiere registrar a un nuevo usuario, la aplicación debe estar disponible. Esto debe suceder el 100% de las veces._
