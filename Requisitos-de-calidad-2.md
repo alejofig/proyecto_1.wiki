@@ -1,4 +1,4 @@
-| Atributo de Calidad | Descripción | Requisito de Calidad |
+| Atributo de Calidad | Requisito de Calidad | Escenario de Calidad  |
 |---------------------|----------------------|----------------------|
 | Escalabilidad | En caso de eventos masivos, es necesario monitorear a los deportistas y notificar con alertas y cambios a los participantes al mismo tiempo, y hasta con 1000 usuarios simultáneos. | Cuando se estén realizando eventos masivos como travesías o maratones, se debe poder monitorear y notificar alertas y cambios hasta para 1000 usuarios simultáneos al mismo tiempo. |
 | Escalabilidad | Cuando ocurren eventos masivos como competencias o salidas deportivas, el registro de los usuarios se puede dar en grandes volúmenes y se debe seguir respondiendo en el tiempo establecido, hasta con 1000 usuarios simultáneos. | Cuando ocurren eventos masivos, se debe poder continuar registrando a nuevos usuarios. Esto debe suceder hasta para 1000 registros simultáneos. |
