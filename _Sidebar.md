@@ -8,6 +8,7 @@
 * [Restricciones de negocio](Restricciones-de-negocio)
 * [Restricciones de tecnología](Restricciones-de-tecnología)
 * [Requisitos de calidad](Requisitos-de-calidad)
+* [Requisitos de calidad 2](Requisitos-de-calidad-2)
 * [Backlog de arquitectura](Backlog-de-arquitectura)
 ## [Documento de estrategia de pruebas](3.-Documento-de-estrategia-de-pruebas)
 * [Documento Estrategia de Pruebas](3.-Documento-de-estrategia-de-pruebas)
