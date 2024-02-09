@@ -1,6 +1,6 @@
 # Formato Tabla
 
-| Atributo de Calidad | Requisito de Calidad | Escenario de Calidad |
+| Atributo de Calidad | Descripción | Requisito de Calidad |
 |---------------------|----------------------|----------------------|
 | Latencia | Generar recordatorios de ingesta de líquido y comida, dado el perfil de ejercicio y el consumo de calorías durante la sesión. Las alertas se deben generar en menos de 3 segundos a partir del cambio de los datos del deportista. | Cuando se esté realizando una actividad física, se quiere generar alarmas para tener recordatorios de la ingesta de líquido y comida, dado el perfil de ejercicio y consumo de calorías durante la sesión de ejercicio. Esto debe suceder en máximo 3 segundos. |
 | Latencia | Tener avisos sobre eventos que estén ocurriendo en el lugar en que se realiza la actividad. Si hay problemas de seguridad o eventos naturales adversos se deben informar en menos de 5 segundos. | Cuando se esté realizando una actividad física, se quiere generar avisos sobre los eventos que estén ocurriendo en el lugar donde se realiza la actividad para prevenir problemas de seguridad y de eventos naturales adversos. Esto debe suceder en máximo 5 segundos. |
