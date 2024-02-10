@@ -12,6 +12,7 @@
 * [Backlog de arquitectura](Backlog-de-arquitectura)
 ## [Documento de estrategia de pruebas](3.-Documento-de-estrategia-de-pruebas)
 * [Documento Estrategia de Pruebas](3.-Documento-de-estrategia-de-pruebas)
+* [Frameworks y ambientes](Frameworks-y-ambientes)
 ## [Visión de arquitectura](4.-Visión-de-arquitectura)
 * [Problema de negocio a resolver](Problema-de-negocio-a-resolver)
 * [Objetivos de los stakeholders](Objetivos-de-los-stakeholders)
@@ -22,4 +23,3 @@
 * [Modelo de dominio](Modelo-de-dominio) 
 * [Modelo de componentes](Modelo-de-componentes) 
 * [Modelo de despliegue](Modelo-de-despliegue) 
-* [Frameworks y ambientes](Frameworks-y-ambientes)
