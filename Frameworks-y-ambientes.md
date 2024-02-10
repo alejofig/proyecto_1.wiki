@@ -14,4 +14,4 @@
 * Playwright 
 
 ## Ambiente cloud para backend, herramientas para test
-* AWS
+* Amazon Web Services (AWS)
