@@ -27,4 +27,5 @@
 
 
 # Requisitos de calidad con prioridad
-[Requisitos de calidad con prioridad](https://github.com/alejofig/proyecto_1/files/14234396/ASR.Priorizados.pdf)
+[Requisitos de calidad con prioridad](https://github.com/alejofig/proyecto_1/files/14234412/ASR.Priorizados.pdf)
+
