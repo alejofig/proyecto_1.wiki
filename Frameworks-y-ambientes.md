@@ -1,11 +1,9 @@
 ## Framework para pruebas
-* Cypress? 
-* Ripperss
+* Cypress 
 
 ## Framework para el componente web, alineado con test e internacionalización
 * Karma
 * Playwright 
-* RIPuppet 
 * Unittest 
 * PostMan 
 
