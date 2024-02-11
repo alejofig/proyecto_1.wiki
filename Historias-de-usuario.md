@@ -1,4 +1,6 @@
-Link para consultar las Historias de usuario (HU): https://final-project-miso.atlassian.net/jira/software/c/projects/PFM/boards/2/backlog
+Link para consultar las Historias de usuario (HU): 
+
+> https://final-project-miso.atlassian.net/jira/software/c/projects/PFM/boards/2/backlog
 
 Las HU están clasificadas de la siguiente manera:
 - Se registran 4 épicas relevantes, agrupadas entre 2 para la aplicación Web y 2 para la aplicación móvil.
