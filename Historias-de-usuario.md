@@ -8,5 +8,6 @@ Las HU están clasificadas de la siguiente manera:
 - Las historias están priorizadas según la importancia de la funcionalidad y están colocadas de orden según su prioridad (la primer historia tiene más prioridad y hacia abajo las siguientes).
 - Se realizó el cálculo de la velocidad, tomando como referencia la historia base de `PFM-32: Registro de deportista`, y sobre ésta se calculó el número de puntos de historia de usuario y los puntos a ser realizados por cada semana (dado que los sprints no tienen la misma duración, se hizo el análisis por semana). 
 El documento donde se evidencian estos cálculos es: 
+[Calculo Velocidad.xlsx](https://github.com/alejofig/proyecto_1/files/14231219/Calculo.Velocidad.xlsx)
 - Luego de realizar el cálculo de velocidad, se realizó mediante Planning Poker la estimación de las demás historias de usuario, cuyo resultado se encuentra registrado en cada HU. La suma total de los puntos por historia de usuario de las historias priorizadas dio como resultado 155 SP. Las historias que no se priorizaron son aquellas que no se van a trabajar debido a que no hacen parte de los requisitos mínimos del proyecto.
 - La capacidad del grupo en términos de puntos de historia es de 24SP.
