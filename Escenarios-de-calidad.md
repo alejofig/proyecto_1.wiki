@@ -24,3 +24,7 @@
 | | | **EC022** Como usuario cuando envío información a la aplicación tercera dado que el sistema no cuenta con comunicación quiero que el sistema procese efectivamente la integración para garantizar que ningun dato se pierda. Esto debe suceder en menos de 2 segundos |
 | Latencia | Si se detecta que el usuario puede incrementar el ejercicio propuesto se debe recalcular el ejercicio. Por el contrario, si se detecta que el nivel del usuario no es el adecuado, se debe reducir la intensidad de la sesión. en caso de ser necesario se deben recalcular y modificar la sesión en menos de 4 segundos | **EC023** Como usuario cuando se detecte que el nivel del ejercicio es el adecuado durante la sesion deportiva dado que el sistema opera normalmente quiero que el sistema recalcule el ejecicio para incrementar el ejecicio propuesto. Esto debe suceder en menos de 4 segundos |
 | | | **EC024** Como usuario cuando se detecte que el nivel del ejercicio no es el adecuado durante la sesion deportiva dado que el sistema opera normalmente quiero que el sistema modifique la sesion para reducir la intensidad de la sesión. Esto debe suceder en menos de 4 segundos |
+
+
+# Requisitos de calidad con prioridad
+[Requisitos de calidad con prioridad](https://github.com/alejofig/proyecto_1/files/14234396/ASR.Priorizados.pdf)
