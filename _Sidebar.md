@@ -10,6 +10,7 @@
 * [Requisitos de calidad](Requisitos-de-calidad)
 * [Escenarios de Calidad](escenarios-de-calidad)
 * [Backlog de arquitectura](Backlog-de-arquitectura)
+* [Historias de usuario](Historias-de-usuario)
 ## [Documento de estrategia de pruebas](3.-Documento-de-estrategia-de-pruebas)
 * [Documento Estrategia de Pruebas](3.-Documento-de-estrategia-de-pruebas)
 * [Frameworks y ambientes](Frameworks-y-ambientes)
