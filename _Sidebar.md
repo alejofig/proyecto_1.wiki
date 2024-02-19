@@ -24,4 +24,4 @@
 * [Modelo de dominio](Modelo-de-dominio) 
 * [Modelo de componentes](Modelo-de-componentes) 
 * [Modelo de despliegue](Modelo-de-despliegue) 
-* [Experimento 1 de arquitectura](Experimento 1) 
+* [Experimento 1 de arquitectura](Experimento-1) 
