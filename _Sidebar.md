@@ -26,4 +26,4 @@
 * [Modelo de despliegue](Modelo-de-despliegue) 
 ## [Modelos de arquitectura](5.-Modelos-de-arquitectura)
 
-* [Experimento 1 de arquitectura](Experimento-1) 
+[Experimento Priorización de eventos y feedback al usuario](https://github.com/alejofig/proyecto_1/files/14398786/Experimento.Final.pdf)
