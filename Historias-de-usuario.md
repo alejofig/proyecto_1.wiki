@@ -2,6 +2,10 @@ Link para consultar las Historias de usuario (HU):
 
 > https://final-project-miso.atlassian.net/jira/software/c/projects/PFM/boards/2/backlog
 
+HU definidas para Sprint 1
+
+> https://final-project-miso.atlassian.net/jira/software/c/projects/PFM/boards/2/backlog
+
 Las HU están clasificadas de la siguiente manera:
 - Se registran 4 épicas relevantes, agrupadas entre 2 para la aplicación Web y 2 para la aplicación móvil.
 - Las historias de usuario están catalogadas como "Story" en Jira y están asociadas a cada épica; se incluye un total de 13HU para la aplicación Web y 17HU para la aplicación móvil del proyecto.
