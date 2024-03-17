@@ -11,7 +11,7 @@
 * [Escenarios de Calidad](escenarios-de-calidad)
 * [Backlog de arquitectura](Backlog-de-arquitectura)
 * [Historias de usuario](Historias-de-usuario)
-* [Lecciones aprendidas Proyecto I](Lecciones-aprendidas)
+* [Lecciones aprendidas Proyecto I](https://github.com/alejofig/proyecto_1/files/14625946/Lecciones.aprendidas.Proyecto.I.pdf)
 ## [Documento de estrategia de pruebas](3.-Documento-de-estrategia-de-pruebas)
 * [Documento Estrategia de Pruebas](3.-Documento-de-estrategia-de-pruebas)
 * [Frameworks y ambientes](Frameworks-y-ambientes)
