@@ -1,5 +1,5 @@
-* Web https://front-web-app-prototipo-web.vercel.app/
+* [Prototipo Web](https://front-web-app-prototipo-web.vercel.app/)
 
-* Móvil https://www.figma.com/file/Z3qeDldE9rASoiPFZnX7sI/SportApp-final?type=design&node-id=0%3A1&mode=design&t=t1Qh8PdEn5FuwqIS-1
+* [Prototipo Móvil](https://www.figma.com/file/Z3qeDldE9rASoiPFZnX7sI/SportApp-final?type=design&node-id=0%3A1&mode=design&t=t1Qh8PdEn5FuwqIS-1)
 
-*  [Documentación técnica](https://github.com/alejofig/proyecto_1/files/14625935/System.Design.pdf)
+* [Documentación técnica](https://github.com/alejofig/proyecto_1/files/14625935/System.Design.pdf)
