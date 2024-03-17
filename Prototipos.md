@@ -6,4 +6,4 @@
 
 * [Guía de usuario prototipo móvil](https://github.com/alejofig/proyecto_1/files/14625944/Guia.de.usuario.Prototipo.movil.pdf)
 
-* [Guía de usuario prototipo web]
+* [Guía de usuario prototipo web](https://github.com/alejofig/proyecto_1/files/14625956/Guia.de.Usuario.App.Web.pdf)
