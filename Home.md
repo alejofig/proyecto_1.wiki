@@ -46,5 +46,5 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 | En caso de conflictos se debe solucionar por el programador haciéndolo sobre la rama de la característica y luego a la rama develop y luego a la rama master | Todos | Hacer Merge con develop | Ramas de nuevas funciones |
 | Todos los merge deben hacerse por pull request que debe tener el formato [X]: [Descripción] donde [X] es el HU correspondiente y Descripción, una descripción de la HU correspondiente | Todos | Hacer Merge con develop | Ramas de nuevas funciones |
 | Solo se debe hacer merge a develop cuando los test hayan pasado | Todos | Hacer Merge con develop | Ramas de nuevas funciones |
-| Solo se debe hacer merge a master cuando los test hayan pasado por medio de Pull Request | Todos | Hacer Merge con master | Ramas de nuevas funciones |
+| Las pruebas se van a realizar en la rama release | Todos | Hacer Merge con release | Ramas de nuevas funciones |
 
