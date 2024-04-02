@@ -17,7 +17,7 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-|MISW4201-202311-Backend-Grupo04  | https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202311-Backend-Grupo04  |Aplicativo "En Forma"   |
+|MISW4502-2024-Grupo11  | https://github.com/alejofig/proyecto_1/  |Aplicativo "SportApp"   |
 
   
 ### Ramas
