@@ -48,3 +48,11 @@ A continuación se propone un flujo de trabajo base para el desarrollo del proye
 | Solo se debe hacer merge a develop cuando los test hayan pasado | Todos | Hacer Merge con develop | Ramas de nuevas funciones |
 | Las pruebas funcionales (cypress) se van a realizar en la rama release | Todos | Hacer Merge con release | Ramas de nuevas funciones |
 
+## Estrategia de Versionamiento
+![image](https://github.com/alejofig/proyecto_1/assets/32364385/12e0cd2d-8f7c-48d8-a37c-4b1d29144bea)
+
+Se hará uso de un versionamiento Semántico el cual consiste de tres etiquetas major, minor y patch
+* Major: Gran cambio en la aplicación implementación de varias funcionalidades
+* Minor: Implementación de funcionalidades intermedias 
+* Patch: Correcciones / ajustes 
+
