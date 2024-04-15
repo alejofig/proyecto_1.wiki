@@ -30,5 +30,5 @@
 * [Experimento Priorización de eventos y feedback al usuario](https://github.com/alejofig/proyecto_1/files/14398786/Experimento.Final.pdf)
 ## [Prototipos](prototipos)
 ## [Artefactos](artefactos)
-* [APK movil] (apk movil)
+* [APK movil](apk-movil)
 
